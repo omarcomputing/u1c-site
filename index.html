@@ -9,7 +9,7 @@
 <meta name="description" content="Under 1% House Edge! When the house keeps less, you win more!">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-5c313d57.css">
+<link rel="stylesheet" href="style-2c39b739.css">
 <title>Under1Casino</title>
 </head>
 <body>
@@ -27,9 +27,8 @@
   <span id="account" class="account" hidden></span>
 </header>
 
+<p id="offline" class="offline" role="alert" hidden>Can’t reach the network right now. Trying again…</p>
 <main class="table">
-  <p id="offline" class="offline" role="alert" hidden>Can’t reach the network right now. Trying again…</p>
-
   <section class="card pick" aria-label="Games">
     <fieldset class="games">
       <legend>Select game</legend>
@@ -44,14 +43,13 @@
   </section>
 
   <section class="card mine" aria-labelledby="ticket-title">
-    <h2 id="ticket-title">Your <span data-game>x2</span> ticket <span id="ticket-bet" class="of"></span></h2>
-    <div class="ticket" id="ticket" data-state="none">
-      <b class="stub" data-game>x2</b>
-      <ol class="number" id="number" aria-label="Ticket number"></ol>
+    <div class="head">
+      <h2 id="ticket-title">Your <span data-game>x2</span> ticket <span id="ticket-bet" class="of"></span></h2>
+      <p id="balance-row" hidden>Your wallet <strong id="balance"></strong></p>
     </div>
+    <div class="ticket" id="ticket" data-state="none"><span class="number" id="number"></span></div>
     <p id="ticket-text">Connect your wallet to play. Your ticket will appear here.</p>
     <p class="steps"><progress id="progress" max="2" value="0" hidden></progress> <span id="progress-text" hidden></span></p>
-    <p id="balance-row" class="balance" hidden>Your wallet <strong id="balance"></strong></p>
   </section>
 
   <section class="card bet" aria-label="Bet">
@@ -79,14 +77,14 @@
       <li>Your third bet buys a ticket, checks the previous…</li>
       <li>Tip: When done gambling, buy a ticket worth almost nothing.</li>
     </ul>
-    <p>Possibility to win on every bet. Use a browser wallet or send directly to the contract address to play.</p>
-    <p><a href="details.html"><strong>Read full details here.</strong></a></p>
   </section>
 
   <section class="card contract">
     <h2>tBNB <span data-game>x2</span> contract</h2>
     <p class="address" id="contract"></p>
     <p class="links"><button type="button" id="copy">Copy address</button> <a id="contract-link" target="_blank" rel="noopener noreferrer">View on BscScan</a></p>
+    <p>Possibility to win on every bet. Use a browser wallet or send directly to the contract address to play.</p>
+    <p><a href="details.html"><strong>Read full details here.</strong></a></p>
   </section>
 </main>
 
@@ -95,6 +93,6 @@
   <ul id="wallet-list"></ul>
   <button type="button" id="wallets-close">Cancel</button>
 </dialog>
-<script type="module" src="app-7ea4fc73.js"></script>
+<script type="module" src="app-9f84bf76.js"></script>
 </body>
 </html>
