@@ -1,25 +1,100 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex">
-    <meta name="color-scheme" content="light dark">
-    <title>Placeholder</title>
-    <style>
-      body {
-        display: grid;
-        min-height: 100vh;
-        margin: 0;
-        place-content: center;
-        text-align: center;
-        font: 1rem/1.5 system-ui, sans-serif;
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <p>Nothing is published here yet.</p>
-    </main>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://bsc-testnet-dataseed.bnbchain.org; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="description" content="Under 1% House Edge! When the house keeps less, you win more!">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style-cfcaaad0.css">
+<title>Under1Casino</title>
+</head>
+<body>
+<svg width="0" height="0" class="hidden" aria-hidden="true">
+  <symbol id="chip" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="50" fill="#980000"/>
+    <circle cx="50" cy="50" r="48.4" fill="none" stroke="#000" stroke-width="3.2" stroke-dasharray="6.7 4.2 6.7 33.08" stroke-dashoffset="8.8"/>
+    <circle cx="50" cy="50" r="40" fill="#000"/>
+  </symbol>
+</svg>
+<p class="notice">Test version on BNB Smart Chain Testnet. It uses test money with no value.</p>
+<header class="top">
+  <a class="brand" href="index.html"><img src="chip-2afd2c18.webp" alt="" width="72" height="72"><span><strong>Under1Casino</strong><em>Under 1% House Edge!</em></span></a>
+  <button type="button" id="wallet">Connect wallet</button>
+  <span id="account" class="account" hidden></span>
+</header>
+
+<main class="table">
+  <p id="offline" class="offline" role="alert" hidden>Can’t reach the network right now. Trying again…</p>
+
+  <section class="card pick" aria-label="Games">
+    <fieldset class="games">
+      <legend>Select game</legend>
+      <label><input type="radio" name="game" id="game-x2"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#chip"/><text x="50" y="51" font-size="36">x2</text></svg><span class="sr">x2</span></label>
+      <label><input type="radio" name="game" id="game-x10"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#chip"/><text x="50" y="51" font-size="31">x10</text></svg><span class="sr">x10</span></label>
+      <label><input type="radio" name="game" id="game-x100"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#chip"/><text x="50" y="51" font-size="24">x100</text></svg><span class="sr">x100</span></label>
+    </fieldset>
+    <dl class="score">
+      <div><dt>Win</dt><dd id="wins">…</dd></div>
+      <div><dt>Loss</dt><dd id="losses">…</dd></div>
+    </dl>
+  </section>
+
+  <section class="card mine" aria-labelledby="ticket-title">
+    <h2 id="ticket-title">Your <span data-game>x2</span> ticket <span id="ticket-bet" class="of"></span></h2>
+    <div class="ticket" id="ticket" data-state="none">
+      <b class="stub" data-game>x2</b>
+      <ol class="number" id="number" aria-label="Ticket number"></ol>
+    </div>
+    <p id="ticket-text">Connect your wallet to see your ticket.</p>
+    <p class="steps"><progress id="progress" max="2" value="0" hidden></progress> <span id="progress-text" hidden></span></p>
+    <p id="balance-row" class="balance" hidden>Your wallet <strong id="balance"></strong></p>
+  </section>
+
+  <section class="card bet" aria-label="Bet">
+    <dl class="facts">
+      <div><dt>Dapp balance</dt><dd id="bank">…</dd></div>
+      <div><dt>Max bet</dt><dd id="max-bet">…</dd></div>
+      <div><dt>Max win</dt><dd id="max-win">…</dd></div>
+    </dl>
+    <form id="bet-form" autocomplete="off">
+      <label for="bet">Bet amount</label>
+      <div class="amount"><input id="bet" inputmode="decimal" spellcheck="false" aria-describedby="message"><span>tBNB</span><button type="button" id="max">Max</button></div>
+      <p class="win">Win amount <strong id="win">–</strong></p>
+      <button type="submit" id="play" class="main">Connect wallet to play</button>
+    </form>
+    <p id="message" class="message" role="status"></p>
+    <p><a id="transaction" hidden target="_blank" rel="noopener noreferrer">View transaction</a></p>
+  </section>
+
+  <section class="card rules">
+    <h2>Rules</h2>
+    <ul>
+      <li>Your bet must be equal to or greater than the amount of gas used for the bet.</li>
+      <li>Your first bet buys a ticket worth your bet amount.</li>
+      <li>Your next bet buys another ticket and checks the previous.</li>
+      <li>Your third bet buys a ticket, checks the previous…</li>
+      <li>Tip: When done gambling, buy a ticket worth almost nothing.</li>
+    </ul>
+    <p>Possibility to win on every bet. Use a browser wallet or send directly to the contract address to play.</p>
+    <p><a href="details.html"><strong>Read full details here.</strong></a></p>
+  </section>
+
+  <section class="card contract">
+    <h2>tBNB <span data-game>x2</span> contract</h2>
+    <p class="address" id="contract"></p>
+    <p class="links"><button type="button" id="copy">Copy address</button> <a id="contract-link" target="_blank" rel="noopener noreferrer">View on BscScan</a></p>
+  </section>
+</main>
+
+<dialog id="wallets" aria-labelledby="wallets-title">
+  <h2 id="wallets-title">Choose your wallet</h2>
+  <ul id="wallet-list"></ul>
+  <button type="button" id="wallets-close">Cancel</button>
+</dialog>
+<script type="module" src="app-81cde224.js"></script>
+</body>
 </html>
