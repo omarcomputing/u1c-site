@@ -1,0 +1,10 @@
+.env
+.env.*
+*.map
+*.jwk
+*.key
+*.pem
+*.p12
+*wallet*.json
+*keyfile*.json
+node_modules/
