@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style-261950e8.css">
 <title>Under1Casino.ar.io</title>
-<script src="view-74df8a4c.js"></script>
+<script src="view-78642e3e.js"></script>
 </head>
 <body>
 <svg width="0" height="0" class="hidden" aria-hidden="true">
@@ -116,18 +116,18 @@
   <ul>
     <li>When you first play, you buy a ticket in the form of a hash.</li>
     <li>This ticket allows you to play the game for the amount of your bet.</li>
-    <li>After confirmation, it takes about a minute to get future blockchain data for your ticket.</li>
+    <li>After confirmation, it takes about a minute to get the future blockchain data that decides if your ticket is a winner.</li>
     <li>On your next play, you buy another ticket for the amount of your bet and at the same time check, or scratch off, your previous ticket.</li>
-    <li>If your previous ticket is a winner, you are paid immediately.</li>
+    <li>When you play again, if your previous ticket was a winner, you are paid immediately.</li>
     <li>The win amount goes back to the address that bought the ticket.</li>
     <li>Always bet from an address that you control. Never bet from an exchange, because the exchange would get your win.</li>
     <li>The payout is the ticket value x2, x10, or x100, depending on the game you played.</li>
     <li>By the third ticket, the process repeats itself.</li>
     <li>Whether you win or lose, each time you get a ticket for the bet amount.</li>
-    <li>Tip: When done gambling, buy a ticket worth almost nothing.</li>
+    <li>Tip: When done gambling, buy a ticket worth almost nothing. This is like paying a very small cash out fee.</li>
   </ul>
 
-  <p>THE WIN/LOSS COUNTS DO NOT UPDATE ON YOUR FIRST BUY because there is no previous ticket to check.</p>
+  <p>THE WIN/LOSS COUNTS DO NOT UPDATE ON YOUR FIRST BUY because there is no previous ticket to check. The total counts are for all players.</p>
 
   <details>
     <summary>How is the house edge calculated?</summary>
@@ -140,7 +140,8 @@
     <p>The playable hashes are split 50%/50% for the x2 game, 10%/90% for the x10 game, 1%/99% for the x100 game.<br>
     0.5735×10^77 (in x2 contract source) is 50% of playable hashes.<br>
     0.1147×10^77 (in x10 contract source) is 10% of playable hashes.<br>
-    0.01147×10^77 (in x100 contract source) is 1% of playable hashes.</p>
+    0.01147×10^77 (in x100 contract source) is 1% of playable hashes.<br>
+    Your chance to win on every bet is 49.53% on x2, 9.91% on x10, and 0.99% on x100.</p>
     <p>The source code of the contracts is visible to the public and verified on a well-known block explorer. (Links below.)</p>
   </details>
 
@@ -165,13 +166,13 @@
     <summary>Why did my transaction fail?</summary>
     <ul>
       <li>If your transaction fails, your ticket will stay the same, and your bet is returned to you, but the gas is spent.</li>
-      <li>Transaction failure is caused by one of the four reasons below.</li>
+      <li>This Dapp checks your bet before you send it, so a failure is rare. It is usually caused by one of the four reasons below.</li>
     </ul>
     <ol>
       <li>You bet too little. Your bet must be equal to or greater than the amount of gas used for the bet.</li>
       <li>You bet too much. The actual max bet is determined at the time of transaction confirmation. By the time your transaction confirms, other bets from other players that get confirmed before your bet will adjust the max bet for your transaction. Depending on your browser, it may round up a long decimal value for the max bet. If you want to make a large bet, it is recommended to bet just under the max.</li>
       <li>You are betting too fast. Wait for the result of your ticket before buying another. If playing without this Dapp (website), wait more than a minute after confirmation.</li>
-      <li>You did not send enough gas with your transaction. Adjust the gas settings in your browser wallet after pressing the bet button.</li>
+      <li>You did not send enough gas with your transaction. This Dapp sets enough gas for you. Do not lower it in your browser wallet.</li>
     </ol>
   </details>
 
@@ -180,7 +181,7 @@
     <ul>
       <li>You can send directly to the contract address.</li>
       <li>Always send from an address that you control, never from an exchange.</li>
-      <li>BNB on BNB Smart Chain is the only thing accepted.</li>
+      <li>BNB on BNB Smart Chain is the only thing accepted. Anything else you send there is lost.</li>
       <li>Wait more than a minute after confirmation between bets.</li>
       <li>Monitor the contract balances and calculate the max bets yourself.</li>
     </ul>
@@ -190,16 +191,16 @@
   </details>
 
   <ul>
-    <li>The x2, the x10, and the x100 contracts operate independently.</li>
+    <li>The x2, the x10, and the x100 contracts operate independently. You can have one ticket in each game at the same time.</li>
     <li>After installing a browser wallet, you must use BNB Smart Chain.</li>
     <li>x1000 contract coming soon!</li>
   </ul>
 
-  <p><strong>tBNB x2 Contract:</strong> (<a href="https://testnet.bscscan.com/address/0x9b490fB7B61433E9184d947D575d607E08c2A479" target="_blank" rel="noopener noreferrer">View on BscScan</a>)<br>
+  <p><strong>tBNB x2 contract</strong> | <a href="https://testnet.bscscan.com/address/0x9b490fB7B61433E9184d947D575d607E08c2A479#code" target="_blank" rel="noopener noreferrer">Source Code</a><br>
   <span class="address">0x9b490fB7B61433E9184d947D575d607E08c2A479</span></p>
-  <p><strong>tBNB x10 Contract:</strong> (<a href="https://testnet.bscscan.com/address/0xD2433aE0Ad0C111bC1c75240A31AA61d1A090b3f" target="_blank" rel="noopener noreferrer">View on BscScan</a>)<br>
+  <p><strong>tBNB x10 contract</strong> | <a href="https://testnet.bscscan.com/address/0xD2433aE0Ad0C111bC1c75240A31AA61d1A090b3f#code" target="_blank" rel="noopener noreferrer">Source Code</a><br>
   <span class="address">0xD2433aE0Ad0C111bC1c75240A31AA61d1A090b3f</span></p>
-  <p><strong>tBNB x100 Contract:</strong> (<a href="https://testnet.bscscan.com/address/0xaF0042C9616edDFceF6Db77a47638E8f053cbf9B" target="_blank" rel="noopener noreferrer">View on BscScan</a>)<br>
+  <p><strong>tBNB x100 contract</strong> | <a href="https://testnet.bscscan.com/address/0xaF0042C9616edDFceF6Db77a47638E8f053cbf9B#code" target="_blank" rel="noopener noreferrer">Source Code</a><br>
   <span class="address">0xaF0042C9616edDFceF6Db77a47638E8f053cbf9B</span></p>
 
   <p><a class="button back" href="#x2">← Back to playing!</a></p>
@@ -216,6 +217,6 @@
   <ul id="wallet-list"></ul>
   <button type="button" id="wallets-close">Cancel</button>
 </dialog>
-<script type="module" src="app-21b4f7fc.js"></script>
+<script type="module" src="app-44c3c073.js"></script>
 </body>
 </html>
