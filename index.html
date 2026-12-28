@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://bsc-testnet-dataseed.bnbchain.org https://bsc-testnet-rpc.publicnode.com https://testnet-rpc.monad.xyz https://rpc.ankr.com https://api.avax-test.network https://avalanche-fuji-c-chain-rpc.publicnode.com https://ethereum-sepolia-rpc.publicnode.com https://eth-sepolia-testnet.api.pocket.network; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://bsc-testnet-dataseed.bnbchain.org https://bsc-testnet-rpc.publicnode.com https://testnet-rpc.monad.xyz https://rpc.ankr.com https://api.avax-test.network https://avalanche-fuji-c-chain-rpc.publicnode.com https://polygon-amoy-bor-rpc.publicnode.com https://poly-amoy-testnet.api.pocket.network; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <meta name="description" content="Under 1% House Edge! When the house keeps less, you win more!">
@@ -33,7 +33,7 @@
   <div class="tools">
     <div id="chain" class="chain">
       <button type="button" id="chain-open" aria-haspopup="menu" aria-expanded="false" aria-controls="chain-list"><span class="sr">Chain: </span><span class="long">BNB Testnet</span><span class="short">tBNB</span><i></i></button>
-      <div id="chain-list" class="list" role="menu" aria-label="Chain" hidden><button type="button" role="menuitemradio" aria-checked="true" data-chain="97">BNB Testnet</button><button type="button" role="menuitemradio" aria-checked="false" data-chain="10143">MON Testnet</button><button type="button" role="menuitemradio" aria-checked="false" data-chain="43113">AVAX Testnet</button><button type="button" role="menuitemradio" aria-checked="false" data-chain="11155111">ETH Testnet</button></div>
+      <div id="chain-list" class="list" role="menu" aria-label="Chain" hidden><button type="button" role="menuitemradio" aria-checked="true" data-chain="97">BNB Testnet</button><button type="button" role="menuitemradio" aria-checked="false" data-chain="10143">MON Testnet</button><button type="button" role="menuitemradio" aria-checked="false" data-chain="43113">AVAX Testnet</button><button type="button" role="menuitemradio" aria-checked="false" data-chain="80002">POL Testnet</button></div>
     </div>
     <div id="connect" class="connect">
       <span id="no-wallet" class="bad" hidden>No&nbsp;wallet detected.</span>
@@ -98,7 +98,7 @@
       <li>Your first bet buys a ticket worth your bet amount.</li>
       <li>Your next bet buys another ticket and checks the previous.</li>
       <li>Your third bet buys a ticket, checks the previous…</li>
-      <li>Tip: When done gambling, cash out with a ticket worth almost nothing.</li>
+      <li>Tip: When done playing, cash out with a ticket worth almost nothing.</li>
     </ul>
   </section>
 
@@ -125,15 +125,15 @@
     <li>After confirmation, it takes about 2 minutes to get the future blockchain data that decides if your ticket is a winner.</li>
     <li>On your next play, you buy another ticket and at the same time check, or scratch off, your previous ticket.</li>
     <li>Previous winning tickets are paid at the time of this check.</li>
-    <li>Three things happen at once: buy a ticket, check your previous ticket, check and collect any winnings.</li>
+    <li>Three things happen at once: buy a ticket, check your previous ticket, collect any winnings from your previous ticket.</li>
     <li>A hash from the past (your ticket) is hashed with future blockchain data.</li>
     <li>Where the outcome hash lands within a range of hashes determines if a ticket is a winner or not.</li>
     <li>The win amount goes back to the address that bought the ticket, so always bet from an address that you control and never from or through an exchange.</li>
     <li>The payout is the ticket value x2, x10, or x100, depending on the game you played.</li>
-    <li>Tip: When done gambling, buy a ticket worth almost nothing. This is like paying a very small cash out fee.</li>
+    <li>Tip: When done playing, buy a ticket worth almost nothing. This is like paying a very small cash out fee.</li>
   </ul>
 
-  <p><strong>THE WIN/LOSS COUNTS DO NOT UPDATE ON YOUR FIRST BUY because you have no previous ticket to check. The total counts are for all of the checked tickets from all players.</strong></p>
+  <p><strong>THE WIN/LOSS COUNTS DO NOT UPDATE ON YOUR FIRST BUY because you have no previous ticket to check.<br>The total counts are for all of the checked tickets from all players.</strong></p>
 
   <details>
     <summary>How is the house edge calculated?</summary>
@@ -223,6 +223,6 @@
   <ul id="wallet-list"></ul>
   <button type="button" id="wallets-close">Cancel</button>
 </dialog>
-<script type="module" src="app-830b9f24.js"></script>
+<script type="module" src="app-808c961e.js"></script>
 </body>
 </html>
