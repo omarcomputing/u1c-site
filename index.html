@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 96x96">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-ca53e0d4.css">
+<link rel="stylesheet" href="style-dc2660dc.css">
 <title>Under1Casino.ar.io</title>
 <script src="view-eeb6e8ad.js"></script>
 </head>
@@ -72,6 +72,19 @@
 </div>
 <div class="ticket" id="ticket"><span class="number" id="number"></span></div>
 <p id="ticket-text" class="oval" role="status"><span>Connect your wallet to play.</span></p>
+<div id="math" class="math" hidden>
+<svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><circle class="loses" cx="100" cy="100" r="91"/><path id="winning"/><path id="edges"/><circle class="hub" cx="100" cy="100" r="50"/><text x="100" y="111" text-anchor="middle" data-game>x2</text><g id="ball"><circle cx="100" cy="29" r="9.5"/></g></svg>
+<div>
+<p>The white ball shows where your ticket landed on a wheel of all possible tickets.<br><strong>It landed at <span id="landed"></span>.</strong> Green wins: 0% to <span id="green"></span>.</p>
+<dl>
+<dt>Math</dt><dd id="formula">sha256(keccak256(ticket number, <span id="prices"></span></dd>
+<dt>Result</dt><dd id="result"></dd>
+<dt>Wins below</dt><dd id="limit"></dd>
+<dt><a id="feed-link" class="chainlink" target="_blank" rel="noopener noreferrer">Chainlink</a></dt><dd id="feed"></dd>
+<dt id="buy-title"><a id="buy-link" target="_blank" rel="noopener noreferrer">Transaction</a></dt><dd id="buy"></dd>
+</dl>
+</div>
+</div>
 </section>
 
 <section class="card bet" aria-label="Bet">
@@ -228,6 +241,6 @@ Source Code: <a class="source" href="https://testnet.bscscan.com/address/0x5B086
 <ul id="wallet-list"></ul>
 <button type="button" id="wallets-close">Cancel</button>
 </dialog>
-<script type="module" src="app-4724b7db.js"></script>
+<script type="module" src="app-38fad156.js"></script>
 </body>
 </html>
