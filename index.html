@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 96x96">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style-7c6b01a2.css">
+<link rel="stylesheet" href="style-2b2510d0.css">
 <title>Under1Casino.ar.io</title>
 <script src="view-270faea1.js"></script>
 </head>
@@ -120,7 +120,7 @@
 <p>Bet on a future hash result.</p>
 <p><a class="button" href="#details">Read full details</a></p>
 <p><a href="#play-without-dapp"><strong>Play game without Dapp!</strong></a></p>
-<p><span class="source"><svg class="coin" aria-hidden="true"><use href="#coin-97"/></svg><strong>BNB</strong></span> <a id="contract-link" target="_blank" rel="noopener noreferrer">Contract Source Code</a> <strong data-game>x2</strong> <span class="odds">(<span id="chance">…</span> odds)</span><br>
+<p><span class="source"><svg class="coin" aria-hidden="true"><use href="#coin-97"/></svg><strong>BNB</strong></span> <strong data-game>x2</strong> <span class="odds">(<span id="chance">…</span> odds) <span class="split">|</span> <a id="contract-link" target="_blank" rel="noopener noreferrer" aria-label="Source code of this contract">Source</a></span><br>
 <span class="address" id="contract"></span></p>
 </section>
 </div>
@@ -152,14 +152,14 @@ Read <i>“How is the house edge calculated?”</i> (below) for exact odds.</p>
 <p>There are 2^256 possible hashes (about 1.15792×10^77).<br>
 Imagine a giant roulette wheel with 2^256 possible numbers.<br>
 Total playable hashes = 1.1470×10^77<br>
-1.1470×10^77 is about 99.057% of 1.15792×10^77<br>
-100% - 99.057% = 0.943%<br>
+1.1470×10^77 is about 99.0568533269% of 2^256<br>
+100% - 99.0568533269% = 0.9431466731%<br>
 About 0.943% (less than 1%) is the house edge.</p>
 <p>The playable hashes are split 50%/50% for the x2 game, 10%/90% for the x10 game, 1%/99% for the x100 game.<br>
 0.5735×10^77 (in x2 contract source) is 50% of playable hashes.<br>
 0.1147×10^77 (in x10 contract source) is 10% of playable hashes.<br>
 0.01147×10^77 (in x100 contract source) is 1% of playable hashes.<br>
-Your chance to win on every bet is 49.53% on x2, 9.91% on x10, and 0.99% on x100.</p>
+Chances are ~49.5284266635% on x2, ~9.9056853327% on x10, and ~0.9905685333% on x100.</p>
 <p>The source code of the contracts is visible to the public and verified on a well-known block explorer. (<a href="#contracts">Links below.</a>)</p>
 </details>
 
@@ -211,18 +211,17 @@ Max Bet for the x100 contract is 0.1% of the contract balance.</p>
 <ul>
 <li>Each game/contract operates and plays independently. You may hold one ticket in each game at the same time.</li>
 <li>After installing and connecting a browser wallet, check your wallet has the same chain selected as this Dapp.</li>
-<li>x1000 CONTRACT COMING SOON!</li>
 </ul>
 
 <div id="contracts">
 <p>The three contracts have the same address on all four chains.</p>
-<p><strong>x2 Contract</strong> <span class="odds">(49.53% odds)</span><br>
+<p><strong>x2 Contract</strong> <span class="odds">(~49.5284266635% odds)</span><br>
 <span class="address">0xa36dEE11f667B901Fd2366874F6CD519b9468184</span><br>
 Source Code: <a class="source" href="https://testnet.bscscan.com/address/0xa36dEE11f667B901Fd2366874F6CD519b9468184#code" target="_blank" rel="noopener noreferrer" aria-label="BNB: source code of the x2 contract on BNB Smart Chain"><svg class="coin" aria-hidden="true"><use href="#coin-97"/></svg><span>BNB</span></a> <span class="bar">|</span> <a class="source" href="https://testnet.monadscan.com/address/0xa36dEE11f667B901Fd2366874F6CD519b9468184#code" target="_blank" rel="noopener noreferrer" aria-label="MON: source code of the x2 contract on Monad"><svg class="coin" aria-hidden="true"><use href="#coin-10143"/></svg><span>MON</span></a> <span class="bar">|</span> <a class="source" href="https://testnet.snowscan.xyz/address/0xa36dEE11f667B901Fd2366874F6CD519b9468184#code" target="_blank" rel="noopener noreferrer" aria-label="AVAX: source code of the x2 contract on Avalanche"><svg class="coin" aria-hidden="true"><use href="#coin-43113"/></svg><span>AVAX</span></a> <span class="bar">|</span> <a class="source" href="https://amoy.polygonscan.com/address/0xa36dEE11f667B901Fd2366874F6CD519b9468184#code" target="_blank" rel="noopener noreferrer" aria-label="POL: source code of the x2 contract on Polygon"><svg class="coin" aria-hidden="true"><use href="#coin-80002"/></svg><span>POL</span></a></p>
-<p><strong>x10 Contract</strong> <span class="odds">(9.91% odds)</span><br>
+<p><strong>x10 Contract</strong> <span class="odds">(~9.9056853327% odds)</span><br>
 <span class="address">0x71232b095bec8c9abD64F2ed4126c1D1B22c1F9E</span><br>
 Source Code: <a class="source" href="https://testnet.bscscan.com/address/0x71232b095bec8c9abD64F2ed4126c1D1B22c1F9E#code" target="_blank" rel="noopener noreferrer" aria-label="BNB: source code of the x10 contract on BNB Smart Chain"><svg class="coin" aria-hidden="true"><use href="#coin-97"/></svg><span>BNB</span></a> <span class="bar">|</span> <a class="source" href="https://testnet.monadscan.com/address/0x71232b095bec8c9abD64F2ed4126c1D1B22c1F9E#code" target="_blank" rel="noopener noreferrer" aria-label="MON: source code of the x10 contract on Monad"><svg class="coin" aria-hidden="true"><use href="#coin-10143"/></svg><span>MON</span></a> <span class="bar">|</span> <a class="source" href="https://testnet.snowscan.xyz/address/0x71232b095bec8c9abD64F2ed4126c1D1B22c1F9E#code" target="_blank" rel="noopener noreferrer" aria-label="AVAX: source code of the x10 contract on Avalanche"><svg class="coin" aria-hidden="true"><use href="#coin-43113"/></svg><span>AVAX</span></a> <span class="bar">|</span> <a class="source" href="https://amoy.polygonscan.com/address/0x71232b095bec8c9abD64F2ed4126c1D1B22c1F9E#code" target="_blank" rel="noopener noreferrer" aria-label="POL: source code of the x10 contract on Polygon"><svg class="coin" aria-hidden="true"><use href="#coin-80002"/></svg><span>POL</span></a></p>
-<p><strong>x100 Contract</strong> <span class="odds">(0.99% odds)</span><br>
+<p><strong>x100 Contract</strong> <span class="odds">(~0.9905685333% odds)</span><br>
 <span class="address">0x5B0869D3d4772AfDE5C0510B38DCAab96a8EF057</span><br>
 Source Code: <a class="source" href="https://testnet.bscscan.com/address/0x5B0869D3d4772AfDE5C0510B38DCAab96a8EF057#code" target="_blank" rel="noopener noreferrer" aria-label="BNB: source code of the x100 contract on BNB Smart Chain"><svg class="coin" aria-hidden="true"><use href="#coin-97"/></svg><span>BNB</span></a> <span class="bar">|</span> <a class="source" href="https://testnet.monadscan.com/address/0x5B0869D3d4772AfDE5C0510B38DCAab96a8EF057#code" target="_blank" rel="noopener noreferrer" aria-label="MON: source code of the x100 contract on Monad"><svg class="coin" aria-hidden="true"><use href="#coin-10143"/></svg><span>MON</span></a> <span class="bar">|</span> <a class="source" href="https://testnet.snowscan.xyz/address/0x5B0869D3d4772AfDE5C0510B38DCAab96a8EF057#code" target="_blank" rel="noopener noreferrer" aria-label="AVAX: source code of the x100 contract on Avalanche"><svg class="coin" aria-hidden="true"><use href="#coin-43113"/></svg><span>AVAX</span></a> <span class="bar">|</span> <a class="source" href="https://amoy.polygonscan.com/address/0x5B0869D3d4772AfDE5C0510B38DCAab96a8EF057#code" target="_blank" rel="noopener noreferrer" aria-label="POL: source code of the x100 contract on Polygon"><svg class="coin" aria-hidden="true"><use href="#coin-80002"/></svg><span>POL</span></a></p>
 </div>
@@ -240,6 +239,6 @@ Source Code: <a class="source" href="https://testnet.bscscan.com/address/0x5B086
 <ul id="wallet-list"></ul>
 <button type="button" id="wallets-close">Cancel</button>
 </dialog>
-<script type="module" src="app-d5fd22b0.js"></script>
+<script type="module" src="app-592390dc.js"></script>
 </body>
 </html>
